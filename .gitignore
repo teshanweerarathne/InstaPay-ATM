@@ -1,0 +1,13 @@
+﻿# Ignore Firebase and Arduino secrets
+**/firebase-key.json
+**/secrets.h
+.env
+
+# Ignore Python cache and virtual environments
+__pycache__/
+*.pyc
+.venv/
+
+# Ignore registered user face images (keep README.txt)
+FaceRecognition/registered_users/*.jpg
+FaceRecognition/registered_users/*.png
